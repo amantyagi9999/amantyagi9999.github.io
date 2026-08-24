@@ -2,14 +2,9 @@
   const header = document.querySelector("[data-header]");
   const toggle = document.querySelector("[data-nav-toggle]");
   const year = document.querySelector("[data-year]");
-  const printBtn = document.querySelector("[data-print-resume]");
 
   if (year) {
     year.textContent = String(new Date().getFullYear());
-  }
-
-  if (printBtn) {
-    printBtn.addEventListener("click", () => window.print());
   }
 
   const onScroll = () => {
@@ -32,7 +27,7 @@
   }
 
   const revealItems = document.querySelectorAll(
-    ".section h2, .about-grid, .skill-groups, .project-list, .resume-doc, .contact-grid"
+    ".section h2, .about-grid, .skill-groups, .project-list, .resume-viewer, .contact-grid"
   );
 
   revealItems.forEach((el) => el.classList.add("reveal"));
