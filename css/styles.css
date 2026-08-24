@@ -186,9 +186,9 @@ strong {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
-  opacity: 0.22;
-  filter: saturate(0.35) brightness(1.15);
+  object-position: center 35%;
+  opacity: 0.28;
+  filter: saturate(0.45) brightness(1.08) contrast(0.95);
   transform: scale(1.02);
   animation: hero-drift 22s ease-in-out infinite alternate;
 }
@@ -197,9 +197,9 @@ strong {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(244, 247, 248, 0.55) 0%, rgba(244, 247, 248, 0.72) 45%, rgba(244, 247, 248, 0.94) 100%),
-    radial-gradient(900px 520px at 12% 18%, rgba(11, 122, 106, 0.08), transparent 60%),
-    radial-gradient(700px 420px at 88% 12%, rgba(90, 110, 130, 0.08), transparent 55%);
+    linear-gradient(180deg, rgba(244, 247, 248, 0.62) 0%, rgba(244, 247, 248, 0.78) 48%, rgba(244, 247, 248, 0.96) 100%),
+    radial-gradient(900px 520px at 12% 18%, rgba(11, 122, 106, 0.1), transparent 60%),
+    radial-gradient(700px 420px at 88% 12%, rgba(40, 70, 100, 0.08), transparent 55%);
 }
 
 .hero-content {
@@ -361,6 +361,54 @@ strong {
 
 .about-facts strong {
   font-size: 1.1rem;
+}
+
+.experience-list {
+  display: grid;
+  gap: 1.35rem;
+  margin-top: 2.5rem;
+}
+
+.experience-item {
+  padding: 1.35rem 0 1.45rem;
+  border-top: 1px solid var(--line);
+}
+
+.experience-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
+
+.experience-item h3 {
+  margin: 0.45rem 0 0.7rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.experience-item ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--ink-soft);
+  display: grid;
+  gap: 0.35rem;
+}
+
+.education-note {
+  margin-top: 2.75rem;
+  padding-top: 1.35rem;
+  border-top: 1px solid var(--line);
+}
+
+.education-note p:last-child {
+  margin: 0.35rem 0 0;
+  color: var(--ink-soft);
 }
 
 .skill-groups {
@@ -641,7 +689,7 @@ strong {
     position: absolute;
     left: 1.5rem;
     right: 1.5rem;
-    top: calc(var(--header-h) + 15.5rem);
+    top: calc(var(--header-h) + 19.5rem);
     justify-content: center;
     background: var(--paper);
   }

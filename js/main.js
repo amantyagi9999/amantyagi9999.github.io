@@ -27,7 +27,7 @@
   }
 
   const revealItems = document.querySelectorAll(
-    ".section h2, .about-grid, .skill-groups, .project-list, .resume-viewer, .contact-grid"
+    ".section h2, .about-grid, .experience-list, .skill-groups, .project-list, .resume-viewer, .contact-grid"
   );
 
   revealItems.forEach((el) => el.classList.add("reveal"));
