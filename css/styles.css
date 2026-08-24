@@ -479,99 +479,34 @@ strong {
   border-color: var(--ink);
 }
 
-.resume-doc {
+.resume-viewer {
   margin-top: 2.25rem;
-  padding: 2.25rem 2rem;
-  background: rgba(255, 255, 255, 0.88);
   border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.92);
+  overflow: hidden;
+  min-height: 80vh;
 }
 
-.resume-doc-header {
-  padding-bottom: 1rem;
-  border-bottom: 2px solid var(--ink);
+.resume-viewer object,
+.resume-viewer iframe {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 640px;
+  border: 0;
+  background: #fff;
 }
 
-.resume-doc-header h3 {
+.resume-fallback {
   margin: 0;
-  font-family: var(--font-display);
-  font-size: clamp(1.8rem, 3vw, 2.35rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-}
-
-.resume-doc-role {
-  margin: 0.3rem 0 0;
-  color: var(--accent-deep);
-  font-weight: 600;
-}
-
-.resume-doc-meta {
-  margin: 0.45rem 0 0;
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-
-.resume-doc-meta a {
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-}
-
-.resume-doc-block {
-  margin-top: 1.35rem;
-}
-
-.resume-doc-block h4 {
-  margin: 0 0 0.5rem;
-  font-family: var(--font-display);
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent-deep);
-}
-
-.resume-doc-block p,
-.resume-doc-block li {
+  padding: 1.5rem;
   color: var(--ink-soft);
 }
 
-.resume-doc-block p {
-  margin: 0;
-}
-
-.resume-doc-block ul {
-  margin: 0.3rem 0 0;
-  padding-left: 1.1rem;
-}
-
-.resume-doc-block li {
-  margin: 0.3rem 0;
-}
-
-.resume-job-title {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  flex-wrap: wrap;
-  color: var(--ink);
-}
-
-.resume-job-title span {
-  color: var(--muted);
-  font-weight: 400;
-}
-
-.resume-skill-lines {
-  list-style: none;
-  padding-left: 0 !important;
-  display: grid;
-  gap: 0.4rem;
-}
-
-.resume-skill-lines strong {
-  display: inline-block;
-  min-width: 6.5rem;
-  color: var(--ink);
+.resume-fallback a {
+  color: var(--accent-deep);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .contact-grid {
@@ -665,8 +600,10 @@ strong {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .resume-doc {
-    padding: 1.5rem 1.15rem;
+  .resume-viewer object,
+  .resume-viewer iframe {
+    min-height: 520px;
+    height: 70vh;
   }
 }
 
@@ -729,10 +666,6 @@ strong {
 }
 
 @media print {
-  body {
-    background: #fff !important;
-  }
-
   .skip-link,
   .site-header,
   .hero,
@@ -741,11 +674,7 @@ strong {
   .work,
   .contact,
   .site-footer,
-  .resume-intro,
-  .resume .eyebrow,
-  .resume h2,
-  .resume .section-lead,
-  .resume-actions {
+  .resume-intro {
     display: none !important;
   }
 
@@ -753,11 +682,15 @@ strong {
     padding: 0 !important;
   }
 
-  .resume-doc {
-    margin: 0 !important;
-    padding: 0 !important;
+  .resume-viewer {
     border: 0 !important;
-    background: #fff !important;
+    min-height: auto;
+  }
+
+  .resume-viewer object,
+  .resume-viewer iframe {
+    height: 100vh;
+    min-height: 100vh;
   }
 }
 
