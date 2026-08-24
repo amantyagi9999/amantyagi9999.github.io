@@ -27,8 +27,25 @@
   }
 
   const revealItems = document.querySelectorAll(
-    ".section h2, .about-grid, .experience-list, .skill-groups, .project-list, .resume-viewer, .contact-grid"
+    ".section h2, .about-grid, .experience-list, .skill-groups, .project-list, .resume-viewer, .contact-grid, .education-note"
   );
+
+  const childSelectors = [
+    [".experience-list", ".experience-item"],
+    [".skill-groups", ".skill-group"],
+    [".project-list", ".project"],
+    [".contact-grid", ".contact-item"],
+    [".about-facts", "li"],
+  ];
+
+  childSelectors.forEach(([parentSel, childSel]) => {
+    document.querySelectorAll(parentSel).forEach((parent) => {
+      parent.querySelectorAll(childSel).forEach((child, index) => {
+        child.classList.add("reveal-child");
+        child.style.transitionDelay = `${0.08 + index * 0.08}s`;
+      });
+    });
+  });
 
   revealItems.forEach((el) => el.classList.add("reveal"));
 
