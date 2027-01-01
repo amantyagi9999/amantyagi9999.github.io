@@ -1,346 +1,144 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aman Tyagi — Software Engineer</title>
-    <meta
-      name="description"
-      content="Aman Tyagi is a software engineer with 8+ years of experience in Java, Spring Boot, and microservices. Open to interview opportunities."
-    />
-    <meta name="author" content="Aman Tyagi" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-header" data-header>
-      <div class="header-inner">
-        <a class="logo" href="#top" aria-label="Aman Tyagi home">AT</a>
-        <nav class="nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#skills">Skills</a>
-          <a href="#work">Projects</a>
-          <a href="#resume">Resume</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <a class="header-cta" href="mailto:amantyagi431@gmail.com?subject=Interview%20Opportunity%20-%20Aman%20Tyagi">
-          Approach for interview
-        </a>
-        <button class="nav-toggle" type="button" aria-label="Open menu" data-nav-toggle>
-          <span></span><span></span>
-        </button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aman Tyagi · Java Backend Engineer</title>
+  <meta name="description" content="Aman Tyagi, backend engineer in Bengaluru with 9+ years building Java and Spring Boot services for banking, CRM and fraud investigations. Explore projects, experience and résumé.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/mark.svg">
+  <script>
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') {
+        document.documentElement.dataset.theme = saved;
+        document.documentElement.dataset.manual = '';
+      }
+    } catch {}
+    if (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches) {
+      document.documentElement.dataset.theme = 'dark';
+    }
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13a9 9 0 0 1-10-10 9 9 0 1 0 10 10Z"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  </svg>
+  <a class="skip" href="#about">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/mark.svg" width="35" height="35" alt="">Aman Tyagi</a>
+      <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Navigation menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav id="links" aria-label="Main">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#resume">Résumé</a>
+      </nav>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#moon"/><use href="#sun"/></svg></button>
+      <a class="btn compact" href="#contact">Get in touch <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </header>
+  <main>
+    <section id="about" class="wrap hero">
+      <div>
+        <p class="status">Open to opportunities</p>
+        <h1>Aman Tyagi<span>Backend Engineer</span></h1>
+        <p class="intro">I have <strong>9+ years of experience</strong> building Java and Spring Boot services. At Matrix IFS, I develop tools that help fraud investigators review transactions and analyze case documents with AI.</p>
+        <div class="actions">
+          <a class="btn" href="assets/Aman_Tyagi_Resume.pdf?v=20261230" download="Aman_Tyagi_Resume.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#download"/></svg>Download résumé</a>
+          <a class="btn outline" href="#work">View projects <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="meta">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#location"/></svg>Bengaluru, India</span>
+          <a href="https://github.com/amantyagi9999">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://www.linkedin.com/in/amant431/">LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
       </div>
-    </header>
-
-    <main id="main">
-      <section class="hero" id="top">
-        <div class="hero-media" aria-hidden="true">
-          <img src="assets/hero.jpg" alt="" />
-          <div class="hero-veil"></div>
-        </div>
-
-        <div class="hero-content">
-          <p class="hero-brand">Aman Tyagi</p>
-          <h1>Software engineer building Java &amp; Spring systems.</h1>
-          <p class="hero-lead">
-            8+ years · Microservices · Salesforce · Open to interviews across India &amp; remote.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#resume">View resume</a>
-            <a class="btn btn-ghost" href="tel:+919818573609">Call</a>
-            <a class="btn btn-ghost" href="mailto:amantyagi431@gmail.com?subject=Interview%20Opportunity%20-%20Aman%20Tyagi">Email</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/amant431/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn btn-ghost" href="https://github.com/amantyagi9999" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section about" id="about">
-        <div class="section-inner">
-          <p class="eyebrow">About</p>
-          <h2>8+ years shipping production Java systems.</h2>
-          <div class="about-grid">
-            <p class="about-copy">
-              I’m a software engineer with hands-on experience designing, developing, and deploying
-              web applications using <strong>Java</strong>, <strong>Spring Boot</strong>, and
-              <strong>microservices</strong>. Currently a <strong>Solution Engineer at Matrix IFS</strong>
-              (remote), focused on scalable backends for compliance and fraud detection.
-              Based in <strong>Dhampur, Bijnore, India</strong> and open to roles across India and remote.
-            </p>
-            <ul class="about-facts">
-              <li>
-                <span>Experience</span>
-                <strong>8+ years</strong>
-              </li>
-              <li>
-                <span>Current role</span>
-                <strong>Solution Engineer · Matrix IFS</strong>
-              </li>
-              <li>
-                <span>Focus</span>
-                <strong>Java · Spring · Microservices</strong>
-              </li>
-              <li>
-                <span>Status</span>
-                <strong>Open to interviews</strong>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section experience" id="experience">
-        <div class="section-inner">
-          <p class="eyebrow">Experience</p>
-          <h2>Where I’ve built and led.</h2>
-          <p class="section-lead">Highlights from my resume — full details in the PDF below.</p>
-
-          <div class="experience-list">
-            <article class="experience-item">
-              <div class="experience-meta">
-                <span>Mar 2025 – Present</span>
-                <span>Remote</span>
-              </div>
-              <h3>Solution Engineer — Matrix IFS</h3>
-              <ul>
-                <li>Build scalable backends for transaction monitoring, compliance, and fraud detection.</li>
-                <li>Developed Case Management System workflows for suspicious transaction investigations.</li>
-                <li>Designed reusable core frameworks, security modules, and shared API components.</li>
-                <li>Maintained Spring Boot microservices for auth, cases, workflow, monitoring, and API gateway.</li>
-              </ul>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-meta">
-                <span>Jul 2022 – Feb 2025</span>
-                <span>Bengaluru</span>
-              </div>
-              <h3>Senior Web Developer — NetApp India Pvt. Ltd.</h3>
-              <ul>
-                <li>Built enterprise CRM applications integrated with Salesforce Sales Cloud.</li>
-                <li>Delivered Spring Boot solutions across full SDLC with CI/CD deployments.</li>
-                <li>Led a cross-functional team of 3+ engineers through delivery and production support.</li>
-                <li>Customized Salesforce with APEX, Flows, SOQL/SOSL, reports, and dashboards.</li>
-              </ul>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-meta">
-                <span>Mar 2021 – Jul 2022</span>
-                <span>Greater Noida</span>
-              </div>
-              <h3>Senior Software Engineer — Coforge Ltd.</h3>
-              <ul>
-                <li>Built Java/Spring Boot microservices for Customer Communication Management (Santander Bank).</li>
-                <li>Handled multi-channel email and SMS communication workflows.</li>
-                <li>Owned SDLC from requirements through CI/CD production releases and KBR support.</li>
-              </ul>
-            </article>
-
-            <article class="experience-item">
-              <div class="experience-meta">
-                <span>Jul 2017 – Mar 2021</span>
-                <span>Noida</span>
-              </div>
-              <h3>Software Engineer — CST Infotech Pvt. Ltd.</h3>
-              <ul>
-                <li>Developed enterprise apps with Java, Spring, Angular, Ext JS, and Spring Boot.</li>
-                <li>Worked across monolithic and microservice architectures.</li>
-                <li>Owned end-to-end delivery with CI/CD and production enhancement support.</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section skills" id="skills">
-        <div class="section-inner">
-          <p class="eyebrow">Skills</p>
-          <h2>What I use in production.</h2>
-          <p class="section-lead">Stack from my resume — Java-first with cloud, CRM, and DevOps depth.</p>
-
-          <div class="skill-groups">
-            <article class="skill-group">
-              <h3>Java &amp; Spring</h3>
-              <ul>
-                <li>Java 7 / 8 / 11</li>
-                <li>Spring Boot</li>
-                <li>Spring MVC</li>
-                <li>Spring AI</li>
-              </ul>
-            </article>
-            <article class="skill-group">
-              <h3>Microservices</h3>
-              <ul>
-                <li>Service architecture</li>
-                <li>API Gateway</li>
-                <li>Service discovery</li>
-                <li>CI / CD</li>
-              </ul>
-            </article>
-            <article class="skill-group">
-              <h3>Data &amp; ORM</h3>
-              <ul>
-                <li>Oracle</li>
-                <li>MySQL</li>
-                <li>JPA</li>
-                <li>Hibernate</li>
-              </ul>
-            </article>
-            <article class="skill-group">
-              <h3>DevOps &amp; Tools</h3>
-              <ul>
-                <li>Docker</li>
-                <li>Kubernetes</li>
-                <li>Maven · Git · Perforce</li>
-                <li>IntelliJ · STS · VS Code</li>
-              </ul>
-            </article>
-            <article class="skill-group">
-              <h3>Salesforce</h3>
-              <ul>
-                <li>Sales Cloud</li>
-                <li>APEX · Triggers</li>
-                <li>SOQL · SOSL</li>
-                <li>Flows · Reports</li>
-              </ul>
-            </article>
-            <article class="skill-group">
-              <h3>Quality &amp; Process</h3>
-              <ul>
-                <li>JUnit</li>
-                <li>JMeter</li>
-                <li>REST APIs · DSA</li>
-                <li>Agile · Scrum</li>
-              </ul>
-            </article>
-          </div>
-
-          <div class="education-note">
-            <p class="eyebrow">Education</p>
-            <p><strong>B.Tech — Krishna Engineering College</strong> · Jul 2012 – Jun 2016 · Mohan Nagar, Ghaziabad</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section work" id="work">
-        <div class="section-inner">
-          <p class="eyebrow">Selected projects</p>
-          <h2>Code recruiters can review on GitHub.</h2>
-          <p class="section-lead">
-            Practice and portfolio repos that complement my production experience.
-          </p>
-
-          <div class="project-list">
-            <a class="project" href="https://github.com/amantyagi9999/AirBnBApp" target="_blank" rel="noopener">
-              <div class="project-meta"><span>01</span><span>Java · Spring Boot</span></div>
-              <h3>AirBnB App</h3>
-              <p>Booking-style backend exploring domain modeling, APIs, and marketplace service flows.</p>
-              <span class="project-link">View on GitHub</span>
-            </a>
-
-            <a class="project" href="https://github.com/amantyagi9999/Linkedin-MS" target="_blank" rel="noopener">
-              <div class="project-meta"><span>02</span><span>Microservices · Java</span></div>
-              <h3>LinkedIn Microservices</h3>
-              <p>Multi-service social architecture with post service boundaries and microservice patterns.</p>
-              <span class="project-link">View on GitHub</span>
-            </a>
-
-            <a class="project" href="https://github.com/amantyagi9999/Microservice-Tutorial" target="_blank" rel="noopener">
-              <div class="project-meta"><span>03</span><span>Spring Cloud · Docker</span></div>
-              <h3>Microservice Tutorial</h3>
-              <p>Hands-on microservice setup covering registration, wiring, and cloud-native Spring patterns.</p>
-              <span class="project-link">View on GitHub</span>
-            </a>
-
-            <a class="project" href="https://github.com/amantyagi9999/systemdesign" target="_blank" rel="noopener">
-              <div class="project-meta"><span>04</span><span>System Design · Java</span></div>
-              <h3>System Design</h3>
-              <p>Design practice supporting interview discussions on scalable backend systems.</p>
-              <span class="project-link">View on GitHub</span>
-            </a>
-          </div>
-
-          <p class="work-more">
-            More repositories on
-            <a href="https://github.com/amantyagi9999" target="_blank" rel="noopener">github.com/amantyagi9999</a>
-          </p>
-        </div>
-      </section>
-
-      <section class="section resume" id="resume">
-        <div class="section-inner">
-          <div class="resume-intro">
-            <div>
-              <p class="eyebrow">Resume</p>
-              <h2>Full resume PDF.</h2>
-              <p class="section-lead">
-                The same resume used for applications — view below or download to share.
-              </p>
-            </div>
-            <div class="resume-actions">
-              <a class="btn btn-primary" href="assets/Aman_Tyagi_Resume.pdf" download="Aman_Tyagi_Resume.pdf">Download PDF</a>
-              <a class="btn btn-ghost resume-ghost" href="assets/Aman_Tyagi_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
-            </div>
-          </div>
-
-          <div class="resume-viewer" aria-label="Aman Tyagi resume PDF">
-            <object data="assets/Aman_Tyagi_Resume.pdf#view=FitH" type="application/pdf" title="Aman Tyagi Resume">
-              <iframe src="assets/Aman_Tyagi_Resume.pdf" title="Aman Tyagi Resume" loading="lazy"></iframe>
-              <p class="resume-fallback">
-                PDF preview isn’t available in this browser.
-                <a href="assets/Aman_Tyagi_Resume.pdf" target="_blank" rel="noopener">Open or download the resume</a>.
-              </p>
-            </object>
-          </div>
-        </div>
-      </section>
-
-      <section class="section contact" id="contact">
-        <div class="section-inner">
-          <p class="eyebrow">Contact</p>
-          <h2>Happy to talk about roles and interviews.</h2>
-          <p class="section-lead">
-            Call, email, or message on LinkedIn. Mention the role and location when you reach out.
-          </p>
-
-          <div class="contact-grid">
-            <a class="contact-item" href="tel:+919818573609">
-              <span>Phone</span>
-              <strong>+91 98185 73609</strong>
-            </a>
-            <a class="contact-item" href="mailto:amantyagi431@gmail.com?subject=Interview%20Opportunity%20-%20Aman%20Tyagi">
-              <span>Email</span>
-              <strong>amantyagi431@gmail.com</strong>
-            </a>
-            <a class="contact-item" href="https://www.linkedin.com/in/amant431/" target="_blank" rel="noopener">
-              <span>LinkedIn</span>
-              <strong>linkedin.com/in/amant431</strong>
-            </a>
-            <a class="contact-item" href="https://github.com/amantyagi9999" target="_blank" rel="noopener">
-              <span>GitHub</span>
-              <strong>github.com/amantyagi9999</strong>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <p>© <span data-year></span> Aman Tyagi</p>
-        <p>Software Engineer · Java · Spring · Microservices</p>
+      <div class="art"><img src="assets/stack.svg" alt="" width="540" height="460"></div>
+    </section>
+    <div class="band">
+      <div class="wrap stack"><span class="label">Core stack</span><strong>Java</strong><strong>Spring Boot</strong><strong>Microservices</strong><strong>Spring AI</strong><strong>Docker</strong><strong>Kubernetes</strong></div>
+    </div>
+    <section class="wrap split" id="experience">
+      <div><p class="label">Career</p><h2>Experience</h2><p>9+ years in software engineering across banking, compliance and enterprise CRM.</p></div>
+      <div class="timeline">
+        <article>
+          <div class="row"><h3>Matrix IFS</h3><small>Mar 2025 – Present</small></div>
+          <p class="role">Solution Engineer · Remote</p>
+          <p>I build transaction monitoring services that help investigators review suspicious activity. I’m developing a GenAI service that analyzes case documents and generates findings, using Amazon Bedrock Guardrails to protect personal information.</p>
+          <p>Multiple teams use the security modules and API specifications I designed for Spring Boot services.</p>
+        </article>
+        <article>
+          <div class="row"><h3>NetApp</h3><small>Jul 2022 – Feb 2025</small></div>
+          <p class="role">Senior Web Developer · Bengaluru</p>
+          <p>I led a team of 3+ engineers delivering and supporting CRM applications. We integrated Spring Boot services with Salesforce Sales Cloud and automated releases through CI/CD pipelines.</p>
+        </article>
+        <article>
+          <div class="row"><h3>Coforge</h3><small>Mar 2021 – Jul 2022</small></div>
+          <p class="role">Senior Software Engineer · Greater Noida</p>
+          <p>I developed Java microservices for Santander Bank’s email and SMS workflows and managed releases from requirements through production support.</p>
+        </article>
+        <article>
+          <div class="row"><h3>CST Infotech</h3><small>Jul 2017 – Mar 2021</small></div>
+          <p class="role">Software Engineer · Noida</p>
+          <p>I built and maintained enterprise applications using Java, Spring MVC, Spring Boot and Angular across monolithic and microservice architectures.</p>
+        </article>
       </div>
-    </footer>
-
-    <script src="js/main.js"></script>
-  </body>
+    </section>
+    <section class="band" id="work">
+      <div class="wrap section">
+        <p class="label">Code on GitHub</p>
+        <div class="row"><h2>Selected projects</h2><a href="https://github.com/amantyagi9999?tab=repositories">All repositories <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out"/></svg></a></div>
+        <div class="projects">
+          <a href="https://github.com/amantyagi9999/Microservice-Tutorial">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v4M5 16v-4h14v4"/><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/></svg>
+            <h3>Banking microservices</h3><p>See how accounts, cards and loans share service discovery, centralized configuration and an API gateway.</p><small>Spring Cloud · Eureka</small>
+          </a>
+          <a href="https://github.com/amantyagi9999/systemdesign">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4c6 0 4-7 10-7h4m-4-3 4 3-4 3M7 12c6 0 4 7 10 7h4m-4-3 4 3-4 3"/></svg>
+            <h3>System design in Java</h3><p>Compare four load balancing strategies and explore designs for a URL shortener, parking system and logging framework.</p><small>Java · Load balancing</small>
+          </a>
+          <a href="https://github.com/amantyagi9999/AirBnBApp">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5 3 3 5-5"/></svg>
+            <h3>Hotel booking API</h3><p>Follow a reservation through room inventory, pricing and payment, including checkout and refunds.</p><small>Spring Boot · Stripe</small>
+          </a>
+          <a href="https://github.com/amantyagi9999/spring-agentic-ai">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 3 2 7 7 2-7 2-2 7-2-7-7-2 7-2ZM20 2v5m-2.5-2.5h5"/></svg>
+            <h3>Agentic AI with Spring</h3><p>An early-stage project where I’m exploring how to build AI agents in a Java application.</p><small>Spring Boot · In progress</small>
+          </a>
+        </div>
+        <div class="more"><span>More code</span><a href="https://github.com/amantyagi9999/DSA450">DSA450 ↗</a><a href="https://github.com/amantyagi9999/neetcode-submissions">NeetCode ↗</a><a href="https://github.com/amantyagi9999/Linkedin-MS">LinkedIn microservices ↗</a></div>
+      </div>
+    </section>
+    <section class="wrap split" id="skills">
+      <div><p class="label">Technical skills</p><h2>Tools I use</h2></div>
+      <dl>
+        <dt>Backend &amp; AI</dt><dd>Java, Spring Boot, Spring MVC, Spring AI, Amazon Bedrock Guardrails</dd>
+        <dt>Architecture</dt><dd>Microservices, REST APIs, OpenAPI, API gateways, service discovery</dd>
+        <dt>Data</dt><dd>Oracle, MySQL, SQL, JPA, Hibernate</dd>
+        <dt>Delivery &amp; testing</dt><dd>Docker, Kubernetes, CI/CD, Git, Maven, JUnit, JMeter</dd>
+        <dt>Salesforce</dt><dd>Sales Cloud, Apex, Flows, SOQL, SOSL</dd>
+      </dl>
+    </section>
+    <section class="wrap" id="resume">
+      <div class="row"><h2>Résumé</h2><div class="actions"><a href="assets/Aman_Tyagi_Resume.pdf?v=20261230" target="_blank" rel="noopener">Open PDF <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out"/></svg></a><a class="btn outline" href="assets/Aman_Tyagi_Resume.pdf?v=20261230" download="Aman_Tyagi_Resume.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#download"/></svg>Download PDF</a></div></div>
+      <p>B.Tech · Krishna Engineering College, Ghaziabad · 2012–2016</p>
+      <details><summary>Preview résumé</summary><iframe loading="lazy" title="Aman Tyagi résumé" src="assets/Aman_Tyagi_Resume.pdf?v=20261230#view=FitH"></iframe></details>
+    </section>
+    <section id="contact" class="band">
+      <div class="wrap section">
+        <p class="label">Contact</p><h2>Let’s talk</h2>
+        <p>I’m open to backend engineering roles across India and remote opportunities.</p>
+        <div class="actions"><a class="btn" href="mailto:amantyagi431@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mail"/></svg>amantyagi431@gmail.com</a><a href="tel:+919818573609">+91 98185 73609</a><a href="https://www.linkedin.com/in/amant431/">LinkedIn <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out"/></svg></a><a href="https://github.com/amantyagi9999">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#out"/></svg></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap row"><span>© <time></time> Aman Tyagi</span><a href="#top">Back to top ↑</a></footer>
+</body>
 </html>
