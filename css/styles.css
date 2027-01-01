@@ -150,18 +150,27 @@ footer {padding-block:26px}
 }
 #education {border-top:1px solid var(--line)}
 #education small {white-space:nowrap}
+.view-picker {position:relative;display:flex;align-items:center;color:var(--accent)}
+.view-picker svg {position:absolute;pointer-events:none;left:12px;width:17px;height:17px}
+.view-picker .chevron {left:auto;right:10px;width:15px;stroke-width:2.2}
+.view-picker .globe-icon {display:none}
+.view-picker:not(:has(option[value="code"]:checked)) .code-icon {display:none}
+.view-picker:not(:has(option[value="code"]:checked)) .globe-icon {display:block}
 #language {
-  font-family:inherit;
-  font-size:14px;
-  font-weight:600;
+  appearance:none;
+  font:600 14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
   height:42px;
-  padding-inline:10px;
-  background:var(--bg);
-  border:1px solid var(--edge);
-  border-radius:10px;
-  color:var(--ink);
+  padding:0 31px 0 36px;
+  text-align:center;
+  text-align-last:center;
+  background:var(--glow);
+  border:1px solid color-mix(in srgb,var(--accent) 21%,transparent);
+  border-radius:12px;
+  color:var(--accent);
   cursor:pointer;
 }
+#language:hover,#language:focus-visible {border-color:var(--accent)}
+#language option {background:var(--bg);color:var(--ink)}
 .mobile-contact {display:none}
 :lang(hi):is(h1,h2,h3,.brand,.label,.stack strong,h1 span) {letter-spacing:normal;line-height:1.35}
 html:lang(hi) h1 {font-size:clamp(42px,6vw,76px)}
@@ -177,11 +186,14 @@ html:lang(hi) .intro {line-height:1.8}
   .compact {display:none}
   .mobile-contact {display:flex}
   .bar {gap:5px}
-  #language {height:38px;padding-inline:5px}
+  #language {height:38px;font-size:13px;padding-inline:29px 24px}
+  .view-picker svg {left:9px;width:15px}
+  .view-picker .chevron {right:6px}
 }
 @media(max-width:360px) {
   .brand {font-size:15px}
-  #language {font-size:13px}
+  #language {padding-inline:8px 22px}
+  .view-picker svg:not(.chevron) {display:none!important}
 }
 
 /* Keep one form across all views so changing the language preserves a draft. */

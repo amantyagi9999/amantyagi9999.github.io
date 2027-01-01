@@ -19,7 +19,7 @@
       document.documentElement.dataset.theme = 'dark';
     }
   </script>
-  <link rel="stylesheet" href="css/styles.css?v=6">
+  <link rel="stylesheet" href="css/styles.css?v=7">
   <link rel="stylesheet" href="css/code.css">
   <script defer src="js/code.js?v=2"></script>
   <script defer src="js/main.js?v=4"></script>
@@ -43,11 +43,16 @@
         <a href="#about" data-hi="परिचय">About</a><a href="#experience" data-hi="अनुभव">Experience</a><a href="#education" data-hi="शिक्षा">Education</a><a href="#work" data-hi="प्रोजेक्ट">Projects</a><a href="#skills" data-hi="कौशल">Skills</a><a href="#resume" data-hi="रिज़्यूमे">Resume</a>
         <a class="mobile-contact" href="#contact" data-hi="संपर्क">Contact</a>
       </nav>
-      <select id="language" aria-label="Language">
-        <option value="code" lang="en" selected>Code</option>
-        <option value="en" lang="en">English</option>
-        <option value="hi" lang="hi">हिन्दी</option>
-      </select>
+      <div class="view-picker">
+        <svg class="code-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>
+        <svg class="globe-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+        <select id="language" aria-label="Language">
+          <option value="code" lang="en" selected>Code</option>
+          <option value="en" lang="en">English</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+        </select>
+        <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </div>
       <button id="theme" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#moon"/><use href="#sun"/></svg></button>
       <a class="btn compact" href="#contact"><span data-hi="संपर्क करें">Get in touch</span> <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#arrow"/></svg></a>
     </div>
