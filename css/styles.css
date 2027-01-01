@@ -42,7 +42,7 @@ nav a,.meta a {color:var(--text);font-weight:500}
 .status:before {content:"";width:8px;height:8px;margin-left:4px;border-radius:50%;background:#13b97e;box-shadow:0 0 0 5px #13b97e20}
 h1,h2,h3,p,dl,dd {margin:0}
 h1,h2,h3,strong,dt {color:var(--ink)}
-h1 {font-size:clamp(50px,6.65vw,86px);line-height:1.06;letter-spacing:-.039em;margin:23px 0}
+h1 {font-size:clamp(43px,5.65vw,73px);line-height:1.06;letter-spacing:-.039em;margin:23px 0}
 h1 span:last-child {display:block;font-size:.77em;color:var(--accent);margin-top:7px;letter-spacing:-.033em}
 .intro {font-size:clamp(17px,1.4vw,19px);max-width:535px;line-height:1.65}
 .intro strong {font-weight:600}
@@ -112,7 +112,7 @@ footer {padding-block:26px}
   .section,.split,#resume {padding-block:55px}
   .projects a {padding:24px}
   .bar {height:66px}
-  h1 {font-size:clamp(42px,10vw,70px)}
+  h1 {font-size:clamp(36px,8.5vw,60px)}
 }
 @media(max-width:620px) {
   .bar {gap:6px}
@@ -173,7 +173,7 @@ footer {padding-block:26px}
 #language option {background:var(--bg);color:var(--ink)}
 .mobile-contact {display:none}
 :lang(hi):is(h1,h2,h3,.brand,.label,.stack strong,h1 span) {letter-spacing:normal;line-height:1.35}
-html:lang(hi) h1 {font-size:clamp(42px,6vw,76px)}
+html:lang(hi) h1 {font-size:clamp(36px,5.1vw,65px)}
 html:lang(hi) .intro {line-height:1.8}
 @media(max-width:1150px) {
   .bar {gap:10px}

@@ -9,7 +9,7 @@
 }
 .code-view .hero {grid-template-columns:49% 51%;padding-block:64px}
 .code-view .hero>div:first-child {padding-right:20px}
-.code-view h1 {font-size:clamp(46px,6.2vw,80px)}
+.code-view h1 {font-size:clamp(39px,5.27vw,68px)}
 .code-view h1 span:last-child {font-size:.67em}
 .code-view .intro,.code-view .label,.code-view .more span {
   font:500 15px/1.65 var(--mono);letter-spacing:0;text-transform:none
