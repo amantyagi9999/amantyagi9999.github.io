@@ -43,7 +43,7 @@ public class AmanTyagi {
     public Profile profile() {
         return new Profile(
             "Aman Tyagi",
-            "Backend Engineer",
+            "AI Enabled Backend Engineer",
             "9+ years",
             "Java & Spring Boot",
             "GenAI: case document analysis",

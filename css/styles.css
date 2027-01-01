@@ -236,3 +236,4 @@ html:lang(hi) .intro {line-height:1.8}
   .profile-intro {gap:15px}
   .portrait {width:86px;border-width:3px}
 }
+h1 span:last-child {text-wrap:balance;line-height:1.12}
