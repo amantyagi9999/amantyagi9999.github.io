@@ -41,6 +41,7 @@ public class AmanTyagi {
 
     @GetMapping("/profile")
     public Profile profile() {
+        boolean openToOpportunities = true;
         return new Profile(
             "Aman Tyagi",
             "AI Enabled Backend Engineer",
@@ -49,11 +50,13 @@ public class AmanTyagi {
             "GenAI: case document analysis",
             "Agentic AI: Spring project in progress",
             "Matrix IFS",
-            "Bengaluru, India"
+            "Bengaluru, India",
+            openToOpportunities
         );
     }
 }`);
   find('.art').replaceWith(profile);
+  find('.status').textContent = 'openToOpportunities = true';
   find('.intro').textContent = '// 9+ years in Java & Spring Boot';
   find('.stack .label').textContent = 'dependencies';
   find('#experience > div > p:last-child').remove();
