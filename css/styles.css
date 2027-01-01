@@ -141,7 +141,7 @@ footer {padding-block:26px}
 @media(max-width:375px) {
   .hero .btn {width:100%}
   .compact {padding:0 7px}
-  .brand img {display:none}
+  .brand img {width:26px;height:26px}
   .meta {gap:9px}
 }
 @media(prefers-reduced-motion:reduce) {

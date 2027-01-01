@@ -46,6 +46,8 @@ public class AmanTyagi {
             "Backend Engineer",
             "9+ years",
             "Java & Spring Boot",
+            "GenAI: case document analysis",
+            "Agentic AI: Spring project in progress",
             "Matrix IFS",
             "Bengaluru, India"
         );
