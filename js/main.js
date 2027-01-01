@@ -27,12 +27,15 @@
     const key = element.tagName === 'META' ? 'content' : 'textContent';
     return {element, key, english: element[key]};
   });
+  const brandIcon = document.querySelector('.brand img');
+  const marks = {code: brandIcon.getAttribute('src'), en: 'assets/mark-en.svg', hi: 'assets/mark-hi.svg'};
   const original = document.querySelector('main');
   const code = buildCodeView(original);
   function setLanguage(value) {
     const hindi = value === 'hi';
     language.value = ['en', 'hi'].includes(value) ? value : 'code';
     root.lang = hindi ? 'hi' : 'en';
+    brandIcon.src = marks[language.value];
     const next = language.value === 'code' ? code : original;
     if (!next.isConnected) document.querySelector('main').replaceWith(next);
     for (const {element, key, english} of translations) {
