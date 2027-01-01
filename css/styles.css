@@ -209,3 +209,18 @@ html:lang(hi) .intro {line-height:1.8}
   .message button,.message form p {grid-column:1;margin-top:14px}
   .message label {padding-top:8px}
 }
+
+.profile-intro {display:flex;align-items:center;gap:22px}
+.portrait {
+  width:clamp(92px,9vw,124px);aspect-ratio:1;flex:none;
+  overflow:hidden;border-radius:50%;border:4px solid var(--bg);
+  box-shadow:0 0 0 1px var(--edge),0 5px 18px #101b331a
+}
+.portrait img {
+  display:block;width:100%;height:100%;object-fit:cover;
+  object-position:50% 68%;transform:translate(8%,-3%) scale(1.53)
+}
+@media(max-width:620px) {
+  .profile-intro {gap:15px}
+  .portrait {width:86px;border-width:3px}
+}
