@@ -27,9 +27,14 @@
     const key = element.tagName === 'META' ? 'content' : 'textContent';
     return {element, key, english: element[key]};
   });
+  const original = document.querySelector('main');
+  const code = buildCodeView(original);
   function setLanguage(value) {
     const hindi = value === 'hi';
-    language.value = root.lang = hindi ? 'hi' : 'en';
+    language.value = ['en', 'hi'].includes(value) ? value : 'code';
+    root.lang = hindi ? 'hi' : 'en';
+    const next = language.value === 'code' ? code : original;
+    if (!next.isConnected) document.querySelector('main').replaceWith(next);
     for (const {element, key, english} of translations) {
       element[key] = hindi ? element.dataset.hi : english;
     }
@@ -40,12 +45,17 @@
     document.querySelector('#resume iframe').title = hindi ? 'अमन त्यागी का रिज़्यूमे (अंग्रेज़ी में)' : 'Aman Tyagi resume';
     applyTheme(root.dataset.theme === 'dark');
   }
-  let preferred = 'en';
-  try { preferred = localStorage.getItem('language') || 'en'; } catch {}
+  let preferred = 'code';
+  try { preferred = localStorage.getItem('portfolioView') || 'code'; } catch {}
   setLanguage(preferred);
   language.addEventListener('change', () => {
+    const section = Array.from(document.querySelectorAll('main section')).reverse()
+      .find(item => item.getBoundingClientRect().top <= 100);
     setLanguage(language.value);
-    try { localStorage.setItem('language', root.lang); } catch {}
+    if (section && window.scrollY > 80) {
+      document.getElementById(section.id).scrollIntoView({behavior: 'instant'});
+    }
+    try { localStorage.setItem('portfolioView', language.value); } catch {}
   });
 
   function setMenu(open) {

@@ -1,0 +1,65 @@
+.code-view {
+  --annotation:#975308; --type:#006b78; --string:#147044;
+  --keyword:#8a32b8; --comment:#596a81; --method:#2554ce;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+}
+[data-theme=dark] .code-view {
+  --annotation:#f9c774; --type:#68dce6; --string:#9ce2a3;
+  --keyword:#d6a0ff; --comment:#a4b3ca; --method:#92baff;
+}
+.code-view .hero {grid-template-columns:49% 51%;padding-block:64px}
+.code-view .hero>div:first-child {padding-right:20px}
+.code-view h1 {font-size:clamp(46px,6.2vw,80px)}
+.code-view h1 span:last-child {font-size:.67em}
+.code-view .intro,.code-view .status,.code-view .label,.code-view .more span {
+  font:500 15px/1.65 var(--mono);letter-spacing:0;text-transform:none
+}
+.code-view .intro {color:var(--comment);max-width:405px}
+.code-view .label {color:var(--method);font-size:14px}
+.code-view .split {grid-template-columns:30% minmax(0,1fr);gap:6%}
+.editor {
+  width:100%;min-width:0;background:var(--bg);border:1px solid var(--edge);
+  border-radius:15px;overflow:hidden;box-shadow:0 10px 32px #1329550b;
+  color:var(--ink);text-align:left
+}
+.hero .editor {box-shadow:0 16px 55px #2954e81a}
+.file-tab {
+  display:flex;align-items:center;gap:10px;background:var(--tint);border-bottom:1px solid var(--line);
+  font:600 13px/1.4 var(--mono);padding:13px 18px;color:var(--ink)
+}
+.file-tab::before {content:"J";font:bold 12px/20px var(--mono);text-align:center;background:var(--button);color:white;width:20px;border-radius:5px}
+.editor code {display:block;counter-reset:row;font:400 14px/1.65 var(--mono);padding:18px 18px 18px 0}
+.code-line {counter-increment:row;display:grid;grid-template-columns:3.5em minmax(0,1fr);min-height:1.65em}
+.code-line::before {content:counter(row);color:var(--comment);opacity:.8;text-align:right;padding-right:1.3em;user-select:none}
+.code-line>span {white-space:pre-wrap;overflow-wrap:anywhere}
+.editor .keyword {color:var(--keyword);font-weight:600}
+.editor .type {color:var(--type)}
+.editor .string {color:var(--string)}
+.editor .method {color:var(--method)}
+.editor .annotation {color:var(--annotation)}
+.editor .comment {color:var(--comment)}
+.code-view .projects a {padding:0;min-width:0;border:0}
+.code-view .projects a:after {top:5px;right:17px;color:var(--accent)}
+.code-view .projects a:hover .editor {border-color:var(--accent)}
+.code-view .projects .editor {height:100%}
+.code-view #resume .editor,.code-view #contact .editor {margin-top:24px}
+@media(max-width:1050px) {
+  .code-view .hero {grid-template-columns:51% 49%}
+  .code-view .split {grid-template-columns:1fr;gap:28px}
+  .editor code {font-size:13px}
+}
+@media(max-width:900px) {
+  .code-view .hero,.code-view .projects {grid-template-columns:minmax(0,1fr);gap:28px}
+  .code-view .hero {padding-block:42px}
+  .code-view .hero>div:first-child {padding:0}
+  .code-view .intro {max-width:none}
+}
+@media(max-width:620px) {
+  .code-view .hero {padding-block:34px}
+  .code-view h1 {margin-block:14px}
+  .code-view .intro,.code-view .status {font-size:13px}
+  .editor code {font-size:clamp(11px,3.1vw,13px);padding:14px 9px 14px 0}
+  .code-line {grid-template-columns:2.7em minmax(0,1fr)}
+  .code-line::before {padding-right:.8em}
+  .file-tab {font-size:12px;padding:12px}
+}
