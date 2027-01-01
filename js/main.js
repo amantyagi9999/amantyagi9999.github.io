@@ -49,7 +49,7 @@
   try { preferred = localStorage.getItem('portfolioView') || 'code'; } catch {}
   setLanguage(preferred);
   language.addEventListener('change', () => {
-    const section = Array.from(document.querySelectorAll('main section')).reverse()
+    const section = Array.from(document.querySelectorAll('main section, #message')).reverse()
       .find(item => item.getBoundingClientRect().top <= 100);
     setLanguage(language.value);
     if (section && window.scrollY > 80) {
@@ -75,5 +75,26 @@
   document.addEventListener('focusin', event => {
     if (!nav.contains(event.target) && !menu.contains(event.target)) setMenu(false);
   });
+  const inquiry = document.getElementById('inquiry');
+  const note = inquiry.elements.message;
+  note.addEventListener('input', () => note.setCustomValidity(''));
+  inquiry.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!note.value.trim()) {
+      note.setCustomValidity(root.lang === 'hi' ? 'अपना संदेश लिखें।' : 'Please enter a message.');
+      note.reportValidity();
+      return;
+    }
+    const fields = new FormData(inquiry);
+    const subject = fields.get('subject').trim() || 'Portfolio inquiry';
+    const body = [
+      fields.get('message').trim(), '',
+      fields.get('name').trim(), fields.get('email').trim()
+    ].join('\n').replace(/\r?\n/g, '\r\n');
+    inquiry.querySelector('[role="status"]').hidden = false;
+    window.location.href = inquiry.action + '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(body);
+  });
+
   document.querySelector('footer time').textContent = new Date().getFullYear();
 })();

@@ -183,3 +183,29 @@ html:lang(hi) .intro {line-height:1.8}
   .brand {font-size:15px}
   #language {font-size:13px}
 }
+
+/* Keep one form across all views so changing the language preserves a draft. */
+.message {display:grid;grid-template-columns:32% minmax(0,1fr);gap:8%;border-bottom:1px solid var(--line)}
+.message>div>svg {width:56px;height:56px;margin-bottom:20px;color:var(--ink)}
+.message form {display:grid;grid-template-columns:23% minmax(0,1fr);gap:28px 16px;align-items:start}
+.message label {font-weight:650;color:var(--ink);padding-top:13px}
+.message label b {color:#007a77}
+.message :is(input,textarea) {
+  width:100%;min-width:0;padding:13px 16px;border:1px solid var(--line);
+  border-radius:6px;background:var(--tint);color:var(--ink);font:inherit
+}
+.message textarea {resize:vertical;min-height:160px}
+.message button {display:inline-flex;width:auto;justify-self:start}
+.message button,.message form p {grid-column:2}
+.message form p {overflow-wrap:anywhere}
+.message form a {color:var(--accent);display:inline}
+[data-theme=dark] .message label b {color:#47e3d8}
+[data-theme=dark] .message :is(input,textarea) {background:#222b3e;border-color:#39455e}
+@media(max-width:960px) {
+  .message {grid-template-columns:minmax(0,1fr);gap:30px}
+}
+@media(max-width:620px) {
+  .message form {grid-template-columns:minmax(0,1fr);gap:8px}
+  .message button,.message form p {grid-column:1;margin-top:14px}
+  .message label {padding-top:8px}
+}
