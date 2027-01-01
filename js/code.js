@@ -54,7 +54,6 @@ public class AmanTyagi {
     }
 }`);
   find('.art').replaceWith(profile);
-  find('.status').textContent = 'openToWork = true';
   find('.intro').textContent = '// 9+ years in Java & Spring Boot';
   find('.stack .label').textContent = 'dependencies';
   find('#experience > div > p:last-child').remove();
